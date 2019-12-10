@@ -36,13 +36,13 @@ There Is Lots Of Commands For You !
 ***
 ### moveX( obj1 [ The Html Object ] , how_many [ How Many Pixels You Want To Move ? Example 10 Or -10 ] )
 
-   It Will Move An Object In Body (Just X Or Vertical).
+   It Will Move An Object In Body (Just X Or Horizontal).
    
    **Notice : You Have To Use init(id) Before Using This Command.**
 ***
 ### moveY( obj1 [ The Html Object ] , how_many [ How Many Pixels You Want To Move ? Example 10 Or -10 ] )
 
-   It Will Move An Object In Body (Just Y Or Horizontal).
+   It Will Move An Object In Body (Just Y Or Vertical).
    
    **Notice : You Have To Use init(id) Before Using This Command.**
 ***
