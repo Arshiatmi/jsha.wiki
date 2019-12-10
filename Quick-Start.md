@@ -67,4 +67,3 @@ Welcome To Quick Start !
 ![Fire Picture](http://s7.picofile.com/file/8381349884/test2.png)
 
 ### Now If You Run index.html And You Have All Of These Together, You Created Your First Game !
-It Will Be Completed Soon ...
