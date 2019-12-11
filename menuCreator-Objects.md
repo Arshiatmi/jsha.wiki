@@ -2,9 +2,10 @@ You Can Create Your Game Menu With This Tool !
 
 First You Have To Create A `<div>` With Some Id That You Want . Then Use Like That : 
 
-   var menu = new menuCreator(id); // Id Of Your Div.
-   menu.[function]();
-
+```
+var menu = new menuCreator(id); // Id Of Your Div.
+menu.function();
+```
 **Notice : Creating A Div Is A Reason To Be More Customized !**
 
 ***
