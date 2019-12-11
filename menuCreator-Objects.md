@@ -69,7 +69,7 @@ First You Have To Create A `<div>` With Some Id That You Want . Then Use Like Th
 ***
 ### addEventAll( event [ The Event Name ] , func [ Function That You Want To Happend After Event ] )
 
-&nbsp;&nbsp;&nbsp;&nbsp; Add Event To All Of Options ! For Example When mouseenter Happend , Color Should Change. Code Example Is : 
+&nbsp;&nbsp;&nbsp;&nbsp; Add Event To All Of Options ! For Example When mouseenter Happend For All Of The Elements, Color Of That Element Should Change. Code Example Is : 
 
     function resume(){
         print("Game Resumed !");
@@ -92,11 +92,22 @@ First You Have To Create A `<div>` With Some Id That You Want . Then Use Like Th
     menu.addOption("Resume Game", resume);
     menu.addOption("About",about);
     menu.addOption("Exit",exit);
-    menu.addEvent("mouseenter","Resume Game",change);
-    menu.addEvent("mouseleave","Resume Game",change2);
-    menu.addEvent("mouseenter","About",change);
-    menu.addEvent("mouseleave","About",change2);
-    menu.addEvent("mouseenter","Exit",change);
-    menu.addEvent("mouseleave","Exit",change2);
+    menu.addEventAll("mouseenter",change);
+    menu.addEventAll("mouseleave",change2);
 
 ***
+### destroy()
+
+&nbsp;&nbsp;&nbsp;&nbsp; Destroy The Menu. Its Good When You Want To Start The Game.
+***
+### setAttribute( name [ Name/Text Of Option ] , what [ The Attribute ] , attribute [ The Value ] )
+
+&nbsp;&nbsp;&nbsp;&nbsp; This Function Will Set An HTML Attribute To The Option. For Example Style, placeholder, href, src, alt And ...
+***
+### setCSS( name [ Name/Text Of Option ] , cmd [ The CSS Code ] )
+
+&nbsp;&nbsp;&nbsp;&nbsp; This Function Will Set Style Attribute To cmd . ( Set To All Of Options )
+***
+### setL( x, y )
+
+&nbsp;&nbsp;&nbsp;&nbsp; This Function Will Set Place Of Div To (x,y) .
