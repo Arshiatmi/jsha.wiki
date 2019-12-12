@@ -61,6 +61,9 @@ Welcome To Quick Start !
     }
     sendEvent("click",update);
 
+### jsha.js File
+It Is The Core File That You Have To Put It Near Other Files.
+
 ### test.jpg Picture
 ![Player Picture](http://s6.picofile.com/file/8381349834/test.jpg)
 ### test2.png Picture
