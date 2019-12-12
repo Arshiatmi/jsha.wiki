@@ -57,7 +57,7 @@ Welcome To Quick Start !
         elem.style.left = parseInt($("myobj").style.left) + 30 + "px";
         document.body.appendChild(elem);
         let fire = new gameObject('fire');
-        var mover = setInterval(move,5);
+        mover = setInterval(move,5);
     }
     sendEvent("click",update);
 
