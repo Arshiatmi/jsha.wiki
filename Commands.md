@@ -48,7 +48,7 @@ There Is Lots Of Commands For You !
 ***
 ### setInMiddle( object ( gameObject Or boardObject ) )
 
-&nbsp;&nbsp;&nbsp;&nbsp;You Can Set A gameObject Or boardObject At Middle !
+&nbsp;&nbsp;&nbsp;&nbsp;You Can Set A gameObject Or boardObject At Middle Of Your Screen !
 ***
 
 ### setImg( obj1 [The Html Object(Img Tag)] , img [Image Source] )
