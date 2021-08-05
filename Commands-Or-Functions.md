@@ -232,3 +232,8 @@ SW : SOUTH-WEST
 ### setTreshold( object_name, func, x, y )
 
 &nbsp;&nbsp;&nbsp;&nbsp;This Will Set A Treshold That When An Object Pass From An Specific Are, Something Happend.object_name Must Be The name Of Objects, For Example "bullets". func Must Be The Function That Will Run When Conditions Are True. x And y Must Be An Array Like [min,max]. Default func Is remove That removes Objects And x And y Defaults Are [0,maxOfScreen].
+
+***
+### checkXO(board)
+
+&nbsp;&nbsp;&nbsp;&nbsp;This Function Is A Function That Checks If X Wins Or O Wins In A boardObject.
