@@ -197,3 +197,6 @@ SW : SOUTH-WEST
 
 &nbsp;&nbsp;&nbsp;&nbsp;Play The Source That You Gave. ( Because Of Some Rules You Cant Play It Auto And You Have To Do It After One Event. For Example When Key 'a' Pressed !
 ***
+### pourX( obj, how_many, y )
+
+&nbsp;&nbsp;&nbsp;&nbsp;This Is Dopest Thing That I Personally Love ! You Can pour a jshaObject In Screen As Many As You Want And In Specific y Of Page. ( y Is Distance To Up Of Page ).You Can Run Like `pourX(enemy,10,100)`. It Will Make 10 Enemies With 100px Distance From up In Equal Distance Between Them ! You Can See Example Of This Thing In [Quick Start](https://github.com/Arshiatmi/jsha/wiki/Quick-Start).
