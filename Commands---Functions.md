@@ -200,3 +200,35 @@ SW : SOUTH-WEST
 ### pourX( obj, how_many, y )
 
 &nbsp;&nbsp;&nbsp;&nbsp;This Is Dopest Thing That I Personally Love ! You Can pour a jshaObject In Screen As Many As You Want And In Specific y Of Page. ( y Is Distance To Up Of Page ).You Can Run Like `pourX(enemy,10,100)`. It Will Make 10 Enemies With 100px Distance From up In Equal Distance Between Them ! You Can See Example Of This Thing In [Quick Start](https://github.com/Arshiatmi/jsha/wiki/Quick-Start).
+
+***
+### collision( obj1, obj2 )
+
+&nbsp;&nbsp;&nbsp;&nbsp;You Can Check That If 2 Objects Have Collision Or Not. Objects Must Be Simple HTML Objects ( Like document.getElementById("id") object ) .
+
+***
+### sleep( ms )
+
+&nbsp;&nbsp;&nbsp;&nbsp;This Function Just Works On async Functions And You Need To Run This Function Like `await sleep(1000);` That Will Wait 1 Second.
+
+***
+### setInMiddle( obj1 )
+
+&nbsp;&nbsp;&nbsp;&nbsp;Set X And Y Of The Object To Middle Of Page. This Should Be gameObject Or a boardObject.
+***
+### getMiddle( obj, mode )
+
+&nbsp;&nbsp;&nbsp;&nbsp;obj Must Be gameObject, boardObject Or A Simple HTML Object. It Will Return Center Of object If mode is "object" And It Will Return Center Of Page Depends On Object If Mode Is "page". Data That Return Is an Array Like [width,height].
+***
+### collisionCheck( mainobject,name,func )
+
+&nbsp;&nbsp;&nbsp;&nbsp;mainobject Must Be Id Of An Object That You Want To Check. name Must Be name Of Object That You Want To Check If Its collisions To Anything Else And func Is Function That Will Be Execute If a collision Happend.
+***
+### restart(  )
+
+&nbsp;&nbsp;&nbsp;&nbsp;Just Restart The Game. ( Refresh Page )
+
+***
+### collisionCheck( mainobject,name,func )
+
+&nbsp;&nbsp;&nbsp;&nbsp;mainobject Must Be Id Of An Object That You Want To Check. name Must Be name Of Object That You Want To Check If Its collisions To Anything Else And func Is Function That Will Be Execute If a collision Happend.
