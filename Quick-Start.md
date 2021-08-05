@@ -82,6 +82,6 @@ It Is The Core File That You Have To Put It Near Other Files.
 ### test2.png Picture
 ![Fire Picture](http://s7.picofile.com/file/8381349884/test2.png)
 ### enemy1.png Picture
-![Enemy Picture](https://s4.uupload.ir/files/enemy1_ykr9.jpg)
+![Enemy Picture](https://s4.uupload.ir/files/enemy1_oyqd.png)
 
 ### Now If You Open index.html And You Have All Of These Together, You Created Your First Game !
