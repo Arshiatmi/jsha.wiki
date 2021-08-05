@@ -229,6 +229,6 @@ SW : SOUTH-WEST
 &nbsp;&nbsp;&nbsp;&nbsp;Just Restart The Game. ( Refresh Page )
 
 ***
-### collisionCheck( mainobject,name,func )
+### setTreshold( object_name, func, x, y )
 
-&nbsp;&nbsp;&nbsp;&nbsp;mainobject Must Be Id Of An Object That You Want To Check. name Must Be name Of Object That You Want To Check If Its collisions To Anything Else And func Is Function That Will Be Execute If a collision Happend.
+&nbsp;&nbsp;&nbsp;&nbsp;This Will Set A Treshold That When An Object Pass From An Specific Are, Something Happend.object_name Must Be The name Of Objects, For Example "bullets". func Must Be The Function That Will Run When Conditions Are True. x And y Must Be An Array Like [min,max]. Default func Is remove That removes Objects And x And y Defaults Are [0,maxOfScreen].
