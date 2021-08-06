@@ -43,7 +43,13 @@ All Functions That Available Now Are Here :
 ***
 ### mouseMove( object, mode )
 
-&nbsp;&nbsp;&nbsp;&nbsp;if mode is "X", object X Always Equals To Mouse X. If mode is "Y", object X Always Equals To Mouse Y. if mode is "B", Both Of object X and Y Always Equals To Mouse X And Y.
+&nbsp;&nbsp;&nbsp;&nbsp;if mode is "X", object X Always Equals To Mouse X. If mode is "Y", object X Always Equals To Mouse Y. if mode is "B", Both Of object X and Y Always Equals To Mouse X And Y. Example : 
+```
+let controller = new keyController();
+let obj1 = new gameObject("myobj");
+controller.mouseMove(obj1,"x"); // It Will Set X of Object To X Of Mouse.
+// mouseMove Method Does Not Need To Call control Method.
+```
 
 ***
 ### initMovement( obj, speed, key )
