@@ -210,11 +210,6 @@ SW : SOUTH-WEST
 ### sleep( ms )
 
 &nbsp;&nbsp;&nbsp;&nbsp;This Function Just Works On async Functions And You Need To Run This Function Like `await sleep(1000);` That Will Wait 1 Second.
-
-***
-### setInMiddle( obj1 )
-
-&nbsp;&nbsp;&nbsp;&nbsp;Set X And Y Of The Object To Middle Of Page. This Should Be gameObject Or a boardObject.
 ***
 ### getMiddle( obj, mode )
 
