@@ -22,8 +22,17 @@ Functions And Methods Are Here :
 ### changeElementsOpacity( name [ name Of Elements ] , percent [ How Many Percent You Wanted To Set Opacity ? ] )
 
 &nbsp;&nbsp;&nbsp;&nbsp;Set Opacity To Some Elements Of The Page.
+
 ***
-## Some Useful Things ...
+### getMiddleWidth(  )
+
+&nbsp;&nbsp;&nbsp;&nbsp;Get Middle Of The Page ( X )
+***
+### getMiddleHeight(  )
+
+&nbsp;&nbsp;&nbsp;&nbsp;Get Middle Of The Page ( Y )
+***
+## Properties
 
 You Can Access To The Page Width Like That : 
 
