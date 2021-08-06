@@ -213,7 +213,7 @@ SW : SOUTH-WEST
 ***
 ### getMiddle( obj, mode )
 
-&nbsp;&nbsp;&nbsp;&nbsp;obj Must Be gameObject, boardObject Or A Simple HTML Object. It Will Return Center Of object If mode is "object" And It Will Return Center Of Page Depends On Object If Mode Is "page". Data That Return Is an Array Like [width,height].
+&nbsp;&nbsp;&nbsp;&nbsp;obj Must Be gameObject, boardObject Or A Simple HTML Object. It Will Return Center Of object If mode is "object" And It Will Return Center Of Page Depends On Object If Mode Is "page". Data That Return Is an JSIN Like ["x":width,"y":height].
 ***
 ### collisionCheck( mainobject,name,func )
 
