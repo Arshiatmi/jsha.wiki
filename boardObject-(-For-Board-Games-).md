@@ -58,7 +58,7 @@ All Methods Are Here :
 ***
 ### finishCondition(func)
 
-&nbsp;&nbsp;&nbsp;&nbsp; If "func" is A Function It Will Run This { func(board.getStatus()) }. And Your Function Will RunLike This And Give Status Like This. But If "func" is a string It Will Try To Specify Your Game Type That You Told JSHA To Check For You. Now Just There Is One Option ( "xo" ) Game That Will Report You Winner.
+&nbsp;&nbsp;&nbsp;&nbsp; If "func" is A Function It Will Run This { func(board.getStatus()) }. And Your Function Will RunLike This And Give Status Like [This](https://github.com/Arshiatmi/jsha/wiki/boardObject-(-For-Board-Games-)#getstatus). But If "func" is a string It Will Try To Specify Your Game Type That You Told JSHA To Check For You. Now Just There Is One Option ( "xo" ) Game That Will Report You Winner.
 ***
 An Example Of Using : 
 
